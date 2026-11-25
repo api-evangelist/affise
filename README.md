@@ -119,6 +119,25 @@ Model Context Protocol servers that expose the API to agents.
 
 - [affise-mcp-server](https://apis.io/servers/affise/affise-mcp-server/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Affise Agentic Access](https://apis.io/agentic-access/affise/affise-agentic-access/)
+
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [offer](https://apis.io/schemas/affise/affise-offer/)
+- [offer_affiliate](https://apis.io/schemas/affise/affise-offer-affiliate/)
+- [offer_caps_structure](https://apis.io/schemas/affise/affise-offer-caps-structure/)
+- [offer_payment_structure](https://apis.io/schemas/affise/affise-offer-payment-structure/)
+- [offer_tier_structure](https://apis.io/schemas/affise/affise-offer-tier-structure/)
+- [payment](https://apis.io/schemas/affise/affise-payment/)
+- [pixel](https://apis.io/schemas/affise/affise-pixel/)
+- [targeting_group_structure](https://apis.io/schemas/affise/affise-targeting-group-structure/)
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
@@ -131,11 +150,38 @@ Postman and Open Collection request collections.
 
 - [API Documentation](https://apis.io/collections/affise/open-affise/)
 
-#### Overlays (1)
+#### Overlays (22)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Affise Admin Adcosts Api Overlay](https://apis.io/overlays/affise/affise-admin-adcosts-api-overlay/)
+- [Affise Admin Advertisers Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-advertisers-api-certification-overlay/)
+- [Affise Admin Affiliates Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-affiliates-api-certification-overlay/)
+- [Affise Admin Automation Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-automation-api-certification-overlay/)
+- [Affise Admin Billing Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-billing-api-certification-overlay/)
+- [Affise Admin Offers Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-offers-api-certification-overlay/)
+- [Affise Admin Other Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-other-api-certification-overlay/)
+- [Affise Admin Presets Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-presets-api-certification-overlay/)
+- [Affise Admin Smartlinks Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-smartlinks-api-certification-overlay/)
+- [Affise Admin Stats Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-stats-api-certification-overlay/)
+- [Affise Admin Tickets Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-tickets-api-certification-overlay/)
+- [Affise Admin Users Api Certification Overlay](https://apis.io/overlays/affise/affise-admin-users-api-certification-overlay/)
+- [Affise Advertiser Offers Api Certification Overlay](https://apis.io/overlays/affise/affise-advertiser-offers-api-certification-overlay/)
+- [Affise Advertiser Stats Api Certification Overlay](https://apis.io/overlays/affise/affise-advertiser-stats-api-certification-overlay/)
+- [Affise Affiliate News Api Certification Overlay](https://apis.io/overlays/affise/affise-affiliate-news-api-certification-overlay/)
+- [Affise Affiliate Offers Api Certification Overlay](https://apis.io/overlays/affise/affise-affiliate-offers-api-certification-overlay/)
+- [Affise Affiliate Other Api Certification Overlay](https://apis.io/overlays/affise/affise-affiliate-other-api-certification-overlay/)
+- [Affise Affiliate Pixels Api Certification Overlay](https://apis.io/overlays/affise/affise-affiliate-pixels-api-certification-overlay/)
+- [Affise Affiliate Profile Api Certification Overlay](https://apis.io/overlays/affise/affise-affiliate-profile-api-certification-overlay/)
+- [Affise Affiliate Smartlinks Api Certification Overlay](https://apis.io/overlays/affise/affise-affiliate-smartlinks-api-certification-overlay/)
+- [Affise Affiliate Stats Api Certification Overlay](https://apis.io/overlays/affise/affise-affiliate-stats-api-certification-overlay/)
 - [Affise Openapi Overlay](https://apis.io/overlays/affise/affise-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Affise API Rules](https://apis.io/rules/affise/affise-rules/)
 
 #### Security (3)
 
@@ -145,11 +191,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Affise Domain Security](https://apis.io/security/affise/affise-domain-security/)
 - [Affise Vulnerability Disclosure](https://apis.io/security/affise/affise-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Affise Plans Pricing](https://apis.io/plans/affise/affise-plans-pricing/)
+- [Affise Price Estimates](https://apis.io/plans/affise/affise-price-estimates/)
 
 #### Rate limits (1)
 
@@ -183,32 +230,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 64.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 70.7** — exemplar · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
-| Contract quality | 60.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 21.1 |
-| Developer ergonomics | 78.0 |
-| Access clarity | 84.2 |
+| Discoverability | 83.3 |
+| Contract quality | 66.7 |
+| Contract governance | 35.6 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 82.6 |
+| Access clarity | 89.4 |
 
-**Agent readiness 36.4** — agent-ready
+**Agent readiness 42.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | yes |
-| Agent Skills | derived (partial credit) |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -219,6 +266,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
