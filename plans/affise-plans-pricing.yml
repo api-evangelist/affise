@@ -1,0 +1,125 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://affise.com/pricing/
+sources:
+- https://affise.com/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Affise Performance tiers with monthly and commitment prices; each plan has conversion/impression
+  caps and overage billed for uncovered events. API integrations access included in all tiers.
+plan_count: 8
+currency: USD
+plans:
+- name: Beginner
+  price_text: $625 monthly or discounted by 7% yearly plan
+  currency: USD
+  period: month
+  included_quota: 7 000 conversions, 5 M impressions, Unlimited clicks, 50 offers, Unlimited partners,
+    Unlimited users
+  overage: After you reach your limit, all your actions will still be tracked, but you'll have to pay
+    for the events, that are not covered by your plan.
+- name: Beginner (with commitment)
+  price_text: $499 monthly or discounted by 7% yearly plan
+  currency: USD
+  period: month
+  included_quota: Only for new customers
+- name: Core
+  price_text: $888 monthly or discounted by 7% yearly plan
+  currency: USD
+  period: month
+  included_quota: 40 000 conversions, 15 M impressions, 2 custom domains
+- name: Core (with commitment)
+  price_text: $699 monthly or discounted by 7% yearly plan
+  currency: USD
+  period: month
+- name: Expand
+  price_text: $1239 monthly or discounted by 7% yearly plan
+  currency: USD
+  period: month
+  included_quota: 50 000 conversions, 20 M impressions, 5 custom domains
+- name: Expand (with commitment)
+  price_text: $999 monthly or discounted by 7% yearly plan
+  currency: USD
+  period: month
+- name: Custom
+  price_text: $2499 monthly or discounted by 7% yearly plan
+  currency: USD
+  period: month
+  included_quota: Conversions - Tailored, Impressions - Tailored, Custom domains - Tailored
+- name: Custom (with commitment)
+  price_text: $1999 monthly or discounted by 7% yearly plan
+  currency: USD
+  period: month
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - metered
+  units: []
+  plans:
+  - name: Beginner
+    access: other
+    model: metered
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Beginner (with commitment)
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Core
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Core (with commitment)
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Expand
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Expand (with commitment)
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Custom
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Custom (with commitment)
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
