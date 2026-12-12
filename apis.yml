@@ -1,0 +1,958 @@
+aid: affise
+
+name: Affise
+
+description: Affise is a performance marketing platform with a REST API for managing affiliate offers, publishers, conversions, payouts, and accessing
+  detailed campaign analytics. The API supports both admin and affiliate panel operations using API key authentication with GET and POST methods
+  across statistics, conversions, offers, partners, and billing endpoints.
+
+type: Index
+
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: high
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+
+accessModel:
+  pricing: enterprise
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Enterprise
+  confidence: high
+  source:
+  - plans
+  - authentication
+  - rate-limits
+  - security
+  - sandbox
+  generated: '2026-12-07'
+  method: derived
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/affise.png
+
+url: https://raw.githubusercontent.com/api-evangelist/affise/refs/heads/main/apis.yml
+
+created: '2026-06-13'
+
+modified: '2026-08-13'
+
+specificationVersion: '0.23'
+
+x-docs-platform: slate
+
+x-docs-platform-confidence: medium
+
+x-docs-platform-checked: 2026-09-17
+
+tags:
+- Affiliate Marketing
+- Performance Marketing
+- Conversion
+- Publishers
+- Analytics
+- Attribution
+
+tags_raw:
+- Affiliate Marketing
+- Performance Marketing
+- Conversions
+- Publishers
+- Analytics
+- Attribution
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
+common:
+- type: AgenticAccess
+  url: agentic-access/affise-agentic-access.yml
+- type: Spectral
+  url: rules/affise-rules.yml
+- type: JSONLD
+  url: json-ld/affise-context.jsonld
+- type: Vocabulary
+  url: vocabulary/affise-vocabulary.yml
+- type: Hosts
+  url: hosts/affise-hosts.yml
+- type: Vendors
+  url: vendors/affise-vendors.yml
+- type: Newsroom
+  url: https://affise.com/press/
+- type: CapabilityMap
+  url: capabilities/affise-capability-edges.yml
+  name: Affise Business Capability Map
+- type: Overlay
+  url: overlays/affise-openapi-overlay.yaml
+- type: MCPServer
+  url: mcp/affise-mcp.yml
+- type: VulnerabilityDisclosure
+  url: security/affise-vulnerability-disclosure.yml
+- type: Security
+  url: https://srs.s4e.io/affise.com/report
+- type: SecurityTxt
+  url: well-known/affise-security.txt
+- type: WellKnown
+  url: well-known/affise-well-known.yml
+- type: DomainSecurity
+  url: security/affise-domain-security.yml
+- type: Authentication
+  url: authentication/affise-authentication.yml
+- type: Conventions
+  url: conventions/affise-conventions.yml
+- type: ErrorCatalog
+  url: errors/affise-problem-types.yml
+- type: Lifecycle
+  url: lifecycle/affise-lifecycle.yml
+- type: Conformance
+  url: conformance/affise-conformance.yml
+- type: Compliance
+  url: https://affise.com/gdpr/
+- type: Sandbox
+  url: sandbox/affise-sandbox.yml
+- type: Webhooks
+  url: asyncapi/affise-postbacks-webhooks.yml
+- type: Packages
+  url: packages/affise-packages.yml
+- type: SDKs
+  url: packages/affise-packages.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: LLMsTxt
+  url: llms/affise-llms.txt
+- type: DeveloperPortal
+  url: https://affise.com/api/
+- type: APIReference
+  url: https://api.affise.com/docs3.2/
+- type: GettingStarted
+  url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+- type: Support
+  url: https://help-center.affise.com/en/
+- type: Postman
+  url: https://github.com/affise/affise-postman-api-collection
+- type: TermsOfService
+  url: https://affise.com/terms/
+- type: PrivacyPolicy
+  url: https://affise.com/privacy-policy/
+- type: SignUp
+  url: https://affise.com/signup/
+- type: Website
+  url: https://affise.com/
+- type: Documentation
+  url: https://help-center.affise.com/en/
+- type: GitHubOrg
+  url: https://github.com/affise
+- type: LinkedIn
+  url: https://www.linkedin.com/company/affise-com/
+- type: Blog
+  url: https://affise.com/blog/
+- type: Pricing
+  url: https://affise.com/pricing/
+- type: StatusPage
+  url: https://status.affise.com/
+- type: X
+  url: https://twitter.com/GetAffise
+- type: Plans
+  url: plans/affise-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/affise-rate-limits.yml
+- type: FinOps
+  url: finops/affise-finops.yml
+- type: BlogRSS
+  url: https://affise.com/blog/feed/
+- type: JSONLDContext
+  url: json-ld/affise-context.jsonld
+- type: UsageTerms
+  url: terms/affise-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/affise-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/affise-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/affise-ai-preferences.yml
+- type: DataLicense
+  url: data-license/affise-data-license.yml
+
+- type: AgentSkills
+  url: https://github.com/affise/mcp-affise
+  name: Agent Skills
+apis:
+- aid: affise:affise-mmp-api
+  name: Affise MMP API
+  description: Mobile Measurement Partner API enabling mobile app attribution tracking, install measurement, event tracking, and audience analytics
+    for iOS, Android, and cross-platform mobile applications.
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/apis-json-logo.jpg
+  humanURL: https://intercom.help/affise-mmp/en
+  baseURL: https://api.affise.com
+  tags:
+  - Mobile Attribution
+  - App Installs
+  - Event
+  - Analytics
+  - Mobile Marketing
+  tags_raw:
+  - Mobile Attribution
+  - App Installs
+  - Events
+  - Analytics
+  - Mobile Marketing
+  properties:
+  - type: Documentation
+    url: https://intercom.help/affise-mmp/en
+  - type: SDKAndroid
+    url: https://github.com/affise/affise-mmp-sdk-android
+  - type: SDKiOS
+    url: https://github.com/affise/affise-mmp-sdk-ios
+  - type: SDKReact
+    url: https://github.com/affise/affise-mmp-sdk-react
+  - type: SDKFlutter
+    url: https://github.com/affise/affise-mmp-sdk-flutter
+  - type: SDKUnity
+    url: https://github.com/affise/affise-mmp-sdk-unity
+  - type: SDKWeb
+    url: https://github.com/affise/affise-mmp-sdk-web
+  contact:
+  - FN: Affise Support
+    url: https://affise.com/contact-us/
+- aid: affise:affise-admin-adcosts-api
+  name: Affise Admin Adcosts API
+  description: Ad cost reporting
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Adcosts
+  tags_raw:
+  - admin-adcosts
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-adcosts-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-advertisers-api
+  name: Affise Admin Advertisers API
+  description: Admin operations on advertisers
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Advertisers
+  tags_raw:
+  - admin-advertisers
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-advertisers-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-affiliates-api
+  name: Affise Admin Affiliates API
+  description: Admin operations on affiliates (partners)
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Affiliates
+  tags_raw:
+  - admin-affiliates
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-affiliates-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-automation-api
+  name: Affise Admin Automation API
+  description: KPI and block-logs automation
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Automation
+  tags_raw:
+  - admin-automation
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-automation-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-billing-api
+  name: Affise Admin Billing API
+  description: Advertiser invoice management
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Billing
+  tags_raw:
+  - admin-billing
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-billing-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-conversions-api
+  name: Affise Admin Conversions API
+  description: Admin conversion editing and import
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Conversions
+  tags_raw:
+  - admin-conversions
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-conversions-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-offers-api
+  name: Affise Admin Offers API
+  description: Admin offer management — create, edit, delete, mass-update, categories, sources, creatives
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin - Offers
+  tags_raw:
+  - admin-offers
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-offers-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+  - type: JSONSchema
+    url: json-schema/affise-targeting-group-structure-schema.json
+  - type: JSONSchema
+    url: json-schema/affise-offer-affiliate-schema.json
+  - type: JSONSchema
+    url: json-schema/affise-offer-schema.json
+  - type: JSONSchema
+    url: json-schema/affise-offer-payment-structure-schema.json
+  - type: JSONSchema
+    url: json-schema/affise-offer-tier-structure-schema.json
+  - type: JSONSchema
+    url: json-schema/affise-offer-caps-structure-schema.json
+- aid: affise:affise-admin-other-api
+  name: Affise Admin Other API
+  description: Other admin endpoints — domains, currencies, custom fields, payment systems
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Other
+  tags_raw:
+  - admin-other
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-other-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-payments-api
+  name: Affise Admin Payments API
+  description: Affiliate payments API. Available for Expand, Custom and Trial plans.
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Payments
+  tags_raw:
+  - admin-payments
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-payments-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+  - type: JSONSchema
+    url: json-schema/affise-payment-schema.json
+- aid: affise:affise-admin-presets-api
+  name: Affise Admin Presets API
+  description: Admin presets management
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Presets
+  tags_raw:
+  - admin-presets
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-presets-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-smartlinks-api
+  name: Affise Admin Smartlinks API
+  description: Admin smartlinks — categories management
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Smartlinks
+  tags_raw:
+  - admin-smartlinks
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-smartlinks-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-stats-api
+  name: Affise Admin Stats API
+  description: Statistics endpoints available to admin (includes admin-only and multi-role)
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin - Stats
+  tags_raw:
+  - admin-stats
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-stats-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-tickets-api
+  name: Affise Admin Tickets API
+  description: Ticket management — list, view, approve/reject affiliate connections to offers and SmartLinks
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Tickets
+  tags_raw:
+  - admin-tickets
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-tickets-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-admin-users-api
+  name: Affise Admin Users API
+  description: Admin user management
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Admin Users
+  tags_raw:
+  - admin-users
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-admin-users-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-advertiser-auth-api
+  name: Affise Advertiser Auth API
+  description: Advertiser registration and login
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Advertiser Auth
+  tags_raw:
+  - advertiser-auth
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-advertiser-auth-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-advertiser-offers-api
+  name: Affise Advertiser Offers API
+  description: Advertiser offer listing
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Advertiser Offers
+  tags_raw:
+  - advertiser-offers
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-advertiser-offers-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+  - type: JSONSchema
+    url: json-schema/affise-offer-affiliate-schema.json
+  - type: JSONSchema
+    url: json-schema/affise-offer-schema.json
+- aid: affise:affise-advertiser-stats-api
+  name: Affise Advertiser Stats API
+  description: Statistics endpoints available to advertiser (multi-role only)
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Advertiser Stats
+  tags_raw:
+  - advertiser-stats
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-advertiser-stats-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-affiliate-conversions-api
+  name: Affise Affiliate Conversions API
+  description: Affiliate conversion import
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate Conversions
+  tags_raw:
+  - affiliate-conversions
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-conversions-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-affiliate-news-api
+  name: Affise Affiliate News API
+  description: Affiliate news feed
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate News
+  tags_raw:
+  - affiliate-news
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-news-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-affiliate-offers-api
+  name: Affise Affiliate Offers API
+  description: Affiliate offer listing, live offers, activation
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate Offers
+  tags_raw:
+  - affiliate-offers
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-offers-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+  - type: JSONSchema
+    url: json-schema/affise-offer-affiliate-schema.json
+  - type: JSONSchema
+    url: json-schema/affise-offer-schema.json
+- aid: affise:affise-affiliate-other-api
+  name: Affise Affiliate Other API
+  description: Affiliate balance, product feeds
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate Other
+  tags_raw:
+  - affiliate-other
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-other-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-affiliate-pixels-api
+  name: Affise Affiliate Pixels API
+  description: Affiliate tracking pixels
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate Pixels
+  tags_raw:
+  - affiliate-pixels
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-pixels-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+  - type: JSONSchema
+    url: json-schema/affise-pixel-schema.json
+- aid: affise:affise-affiliate-postbacks-api
+  name: Affise Affiliate Postbacks API
+  description: Affiliate postback management
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate Postbacks
+  tags_raw:
+  - affiliate-postbacks
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-postbacks-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-affiliate-profile-api
+  name: Affise Affiliate Profile API
+  description: Affiliate profile, API key
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate Profile
+  tags_raw:
+  - affiliate-profile
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-profile-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-affiliate-smartlinks-api
+  name: Affise Affiliate Smartlinks API
+  description: Affiliate smartlinks, referrals
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate Smartlinks
+  tags_raw:
+  - affiliate-smartlinks
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-smartlinks-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-affiliate-stats-api
+  name: Affise Affiliate Stats API
+  description: Statistics endpoints available to affiliate (multi-role + affiliate-only)
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Affiliate Stats
+  tags_raw:
+  - affiliate-stats
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-affiliate-stats-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+- aid: affise:affise-resources-api
+  name: Affise Resources API
+  description: Public lookup data — countries, regions, ISPs, OSes, goals, browsers, cities, etc.
+  humanURL: https://affise.com/api/
+  baseURL: https://api.affise.com
+  tags:
+  - Resources
+  tags_raw:
+  - resources
+  properties:
+  - type: OpenAPI
+    url: openapi/affise-resources-api-openapi.yml
+  - type: APIReference
+    url: https://api.affise.com/docs3.2/
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6492567-api-3-2-documentation-overview-admins
+  - type: Documentation
+    url: https://help-center.affise.com/en/articles/6790524-api-3-1-documentation-overview-affiliates
+  - type: GettingStarted
+    url: https://help-center.affise.com/en/articles/6463675-start-with-api-admins
+  - type: PostmanCollection
+    url: https://github.com/affise/affise-postman-api-collection
+  - type: ToolCrosswalk
+    url: mcp/affise-tool-crosswalk.yml
+  - type: DataModel
+    url: data-model/affise-data-model.yml
+
+x-enrichment:
+  date: '2026-10-27'
+  status: nochange
+  artifacts_added: 0
+  pass: modular-v1
+  engine: identity=local,contract=local,surfaces=local,docs=local,regulatory=local
